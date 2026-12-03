@@ -1,0 +1,26 @@
+[
+  {
+    "evidence_id": "ev-cs-01",
+    "source_type": "past_exam",
+    "title": "Fall 2024 Exam Exemplar: Graph Cycle Detection",
+    "content": "Student #4092 achieved 24/25 on Algorithmic Correctness. Used standard 3-color DFS traversal (WHITE, GRAY, BLACK). Cleanly handled disconnected component by wrapping DFS in an outer loop over all vertices V. Included comment: '// Vertex in GRAY state implies a back-edge, hence a cycle is present'.",
+    "matched_criterion_id": "crit-algo-correctness",
+    "metadata": {"term": "Fall 2024", "marker": "TA Chen"}
+  },
+  {
+    "evidence_id": "ev-cs-02",
+    "source_type": "marking_standard",
+    "title": "Faculty Guidance Note: Invariant Documentation",
+    "content": "Faculty consensus on Code Quality: To receive Proficient (16+), students must explicitly state the invariant maintained across loop iterations. Saying 'this loop finds the cycle' is insufficient; must state 'prior to iteration i, vertices 0..i-1 have been visited and proven cycle-free'.",
+    "matched_criterion_id": "crit-code-quality",
+    "metadata": {"source": "Course Syllabus Annex C"}
+  },
+  {
+    "evidence_id": "ev-hist-01",
+    "source_type": "exemplar_answer",
+    "title": "HIST105 High Benchmark Exemplar: Thesis Construction",
+    "content": "Exemplary paper #881: 'Rather than attributing the collapse solely to external economic blockades, the evidence demonstrates an internal legitimacy crisis driven by agrarian reform stalling.' Directly addresses conflicting interpretations, qualifying for 23/25 points.",
+    "matched_criterion_id": "crit-1",
+    "metadata": {"course": "HIST105"}
+  }
+]

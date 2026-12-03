@@ -1,0 +1,105 @@
+{
+  "metadata": {
+    "exam_id": "CS201-Algorithms",
+    "title": "CS201 Data Structures & Algorithms Final Exam",
+    "subject": "Computer Science",
+    "total_points": 50.0,
+    "author": "Prof. Alan Turing",
+    "version": "2.1",
+    "strict_rule_preservation": true
+  },
+  "general_guidance": "Marking should focus on correctness, asymptotic efficiency, and clean handling of boundary edge cases. Partial credit is encouraged for correct logic with minor syntax flaws.",
+  "criteria": [
+    {
+      "criterion_id": "crit-algo-correctness",
+      "title": "Algorithmic Correctness & Edge Cases",
+      "description": "Implementation of dynamic programming / graph traversal including handling of base cases, null inputs, and cyclic references.",
+      "weight": 25.0,
+      "item_quality_threshold": "Proficient (16-20 pts) passes benchmark",
+      "answer_key_anchors": [
+        "Time complexity must be O(V + E) or O(N log N)",
+        "Must correctly identify cycle using visited state array (0=unvisited, 1=visiting, 2=visited)",
+        "Empty graph or disconnected graph base case handled"
+      ],
+      "bands": [
+        {
+          "band_id": "exemplary",
+          "label": "Exemplary",
+          "min_score": 21.0,
+          "max_score": 25.0,
+          "descriptor": "Flawless algorithmic logic. Explicitly handles all edge cases (disconnected components, zero nodes, self-loops) with optimal asymptotic bounds.",
+          "qualifiers": ["flawless", "optimal", "explicitly"]
+        },
+        {
+          "band_id": "proficient",
+          "label": "Proficient (Benchmark)",
+          "min_score": 16.0,
+          "max_score": 20.0,
+          "descriptor": "Correct core logic passing nominal test cases. Minor omission in secondary edge case or slightly non-optimal auxiliary space.",
+          "qualifiers": ["correct", "minor", "nominal"]
+        },
+        {
+          "band_id": "developing",
+          "label": "Developing",
+          "min_score": 10.0,
+          "max_score": 15.0,
+          "descriptor": "Partial algorithmic implementation with recognizable approach, but contains off-by-one errors or infinite recursion risk on cyclic inputs.",
+          "qualifiers": ["partial", "recognizable"]
+        },
+        {
+          "band_id": "unsatisfactory",
+          "label": "Unsatisfactory",
+          "min_score": 0.0,
+          "max_score": 9.0,
+          "descriptor": "Fundamental misunderstanding of algorithmic paradigm or non-terminating solution.",
+          "qualifiers": ["fundamental", "non-terminating"]
+        }
+      ]
+    },
+    {
+      "criterion_id": "crit-code-quality",
+      "title": "Code Structure & Invariant Documentation",
+      "description": "Code readability, modularity, descriptive variable naming, and clear comments explaining loop invariants.",
+      "weight": 25.0,
+      "item_quality_threshold": "Proficient (16-20 pts)",
+      "answer_key_anchors": [
+        "Modular helper functions for state updates",
+        "Clear loop invariant comment explaining termination condition"
+      ],
+      "bands": [
+        {
+          "band_id": "exemplary",
+          "label": "Exemplary",
+          "min_score": 21.0,
+          "max_score": 25.0,
+          "descriptor": "Exceptionally clean, modular code with self-documenting identifiers and rigorous loop invariant specifications.",
+          "qualifiers": ["exceptionally", "rigorous"]
+        },
+        {
+          "band_id": "proficient",
+          "label": "Proficient",
+          "min_score": 16.0,
+          "max_score": 20.0,
+          "descriptor": "Well-structured code with clear variable names and basic inline comments explaining key decisions.",
+          "qualifiers": ["well-structured", "clear", "basic"]
+        },
+        {
+          "band_id": "developing",
+          "label": "Developing",
+          "min_score": 10.0,
+          "max_score": 15.0,
+          "descriptor": "Monolithic function design, obscure variable abbreviations (e.g. x, y, temp1), or sparse commenting.",
+          "qualifiers": ["monolithic", "obscure", "sparse"]
+        },
+        {
+          "band_id": "unsatisfactory",
+          "label": "Unsatisfactory",
+          "min_score": 0.0,
+          "max_score": 9.0,
+          "descriptor": "Completely unreadable code lacking structure or explanation.",
+          "qualifiers": ["unreadable"]
+        }
+      ]
+    }
+  ]
+}
